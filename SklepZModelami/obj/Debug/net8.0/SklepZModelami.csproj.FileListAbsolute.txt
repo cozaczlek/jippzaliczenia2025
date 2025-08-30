@@ -1,0 +1,14 @@
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\bin\Debug\net8.0\SklepZModelami.exe
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\bin\Debug\net8.0\SklepZModelami.deps.json
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\bin\Debug\net8.0\SklepZModelami.runtimeconfig.json
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\bin\Debug\net8.0\SklepZModelami.dll
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\bin\Debug\net8.0\SklepZModelami.pdb
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.AssemblyInfoInputs.cache
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.AssemblyInfo.cs
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.csproj.CoreCompileInputs.cache
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.dll
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\refint\SklepZModelami.dll
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.pdb
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\SklepZModelami.genruntimeconfig.cache
+C:\Users\filip\RiderProjects\ConsoleApp9\SklepZModelami\obj\Debug\net8.0\ref\SklepZModelami.dll
